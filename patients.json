@@ -1,52 +1,68 @@
 {
-  "P001": {
-    "name": "Ananya Verma",
+  "001": {
+    "name": "SHUBHAM NIMJE",
+    "email": "shubhamnimje001@gmail.com",
+    "city": "Pune",
+    "age": 32,
+    "gender": "male",
+    "height": 5.8,
+    "weight": 58.0,
+    "bmi": 1.72,
+    "verdict": "Underweight"
+  },
+  "002": {
+    "name": "ANANYA VERMA",
+    "email": "ananyaverma002@gmail.com",
     "city": "Guwahati",
     "age": 28,
     "gender": "female",
-    "height": 1.65,
-    "weight": 90.0,
-    "bmi": 33.06,
-    "verdict": "Obese"
-  },
-  "P002": {
-    "name": "Ravi Mehta",
-    "city": "Mumbai",
-    "age": 35,
-    "gender": "male",
-    "height": 1.75,
-    "weight": 85,
-    "bmi": 27.76,
-    "verdict": "Overweight"
-  },
-  "P003": {
-    "name": "Sneha Kulkarni",
-    "city": "Pune",
-    "age": 22,
-    "gender": "female",
-    "height": 1.6,
-    "weight": 45,
-    "bmi": 17.58,
+    "height": 5.2,
+    "weight": 48.0,
+    "bmi": 1.78,
     "verdict": "Underweight"
   },
-  "P004": {
-    "name": "Arjun Verma",
-    "city": "Mumbai",
+  "003": {
+    "name": "RAVI MEHTA",
+    "email": "ravimehta003@gmail.com",
+    "city": "Guwahati",
+    "age": 35,
+    "gender": "male",
+    "height": 5.6,
+    "weight": 68.0,
+    "bmi": 2.17,
+    "verdict": "Underweight"
+  },
+  "004": {
+    "name": "SNEHA KULKARNI",
+    "email": "snehakulkarni004@gmail.com",
+    "city": "Pune",
+    "age": 45,
+    "gender": "male",
+    "height": 5.9,
+    "weight": 65.0,
+    "bmi": 1.87,
+    "verdict": "Underweight"
+  },
+  "005": {
+    "name": "ARJUN VERMA",
+    "email": "arjunverma005@gmail.com",
+    "city": "Pune",
     "age": 40,
     "gender": "male",
-    "height": 1.8,
-    "weight": 90.0,
-    "bmi": 27.78,
-    "verdict": "Normal"
+    "height": 4.9,
+    "weight": 50.0,
+    "bmi": 2.08,
+    "verdict": "Underweight"
   },
-  "P005": {
-    "name": "Neha Sinha",
-    "city": "Kolkata",
+  "006": {
+    "name": "NEHA SINHA",
+    "email": "nehasinha006@gmail.com",
+    "city": "Pune",
     "age": 30,
     "gender": "female",
-    "height": 1.55,
-    "weight": 75,
-    "bmi": 31.22,
-    "verdict": "Obese"
+    "height": 4.2,
+    "weight": 50.0,
+    "bmi": 2.83,
+    "verdict": "Underweight"
   }
 }
